@@ -1,0 +1,15 @@
+baseURL = "http://localhost:1313/"
+languageCode = "zh-cn"
+title = "YSQ 技术博客"
+theme = "PaperMod"
+disableKinds = ["RSS"]
+
+[pagination]
+pagerSize = 5
+
+[params]
+author = "YSQ"
+ShowReadingTime = true
+ShowCodeCopyButtons = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
